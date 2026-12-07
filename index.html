@@ -20,8 +20,8 @@
             min-height: 100vh;
             display: flex;
             flex-direction: column;
-            justify-content: flex-start;   /* ✅ nasa TAAS */
-            align-items: center;           /* ✅ pahalang na gitna */
+            justify-content: flex-start;
+            align-items: center;
             padding-top: 20px;
             background: #ffffff;
         }
@@ -39,32 +39,14 @@
             margin: 0 auto;
         }
 
-        #timer {
-            text-align: center;
-            font-family: Arial, sans-serif;
-            font-size: 24px;
-            color: #333;
-            margin-bottom: 20px;
-            width: 100%;
-            padding: 0 16px;
-            word-wrap: break-word;
-        }
-
         #button-container {
-            display: none;
             text-align: center;
             width: 100%;
             padding: 0 16px;
-        }
-
-        #button-container.show {
-            display: block;
         }
     </style>
 </head>
 <body>
-
-    <div id="timer">Please wait: 20 seconds</div>
 
     <div id="button-container">
         <a href='https://wearydouble.com/d.muFYz/d/GNN/vSZ_G/UZ/PeLm_9RuZZ/UslNkyPYTNcG2/N/TZY/xYNqzCM/t/N/zeY/1HNujcE/3ENPwi' onclick="
@@ -75,23 +57,6 @@
             <img src="https://raw.githubusercontent.com/mobiflix/yts/8b355235cc2a1491774024a11d05b97d356881b8/target4.png" alt="Button Image">
         </a>
     </div>
-
-    <script>
-        let seconds = 20;
-        const timerEl = document.getElementById('timer');
-        const buttonContainer = document.getElementById('button-container');
-
-        const countdown = setInterval(() => {
-            seconds--;
-            if (seconds > 0) {
-                timerEl.textContent = `Please wait: ${seconds} second${seconds !== 1 ? 's' : ''}`;
-            } else {
-                clearInterval(countdown);
-                timerEl.style.display = 'none';
-                buttonContainer.classList.add('show');
-            }
-        }, 1000);
-    </script>
 
 </body>
 </html>
